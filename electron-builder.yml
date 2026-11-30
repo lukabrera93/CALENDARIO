@@ -1,0 +1,37 @@
+appId: com.luciocabrera.districal
+productName: DistriCal
+copyright: Copyright (c) 2026 Lucio Pastor Cabrera Olmedo
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-server/**/*
+  - electron/**/*
+  - build/icon.png
+  - build/icon.ico
+  - package.json
+  - "!data/**"
+  - "!src/**"
+  - "!server/**"
+  - "!windows/**"
+  - "!public/**"
+asar: true
+asarUnpack:
+  - dist-server/sql-wasm.wasm
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "DistriCal-Setup-${version}.${ext}"
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: DistriCal
+  deleteAppDataOnUninstall: false

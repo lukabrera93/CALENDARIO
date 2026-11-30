@@ -1,0 +1,6 @@
+{
+  "name": "DistriCal — Gestión de Retiros por Distrito",
+  "description": "Calendario operativo y control de retiros quincenales por servicio, seguimiento de informes, mensajes de WhatsApp, gráficos de cumplimiento y respaldos automáticos en SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

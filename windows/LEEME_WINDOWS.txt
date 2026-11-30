@@ -1,0 +1,28 @@
+DistriCal - Paquete para Windows
+Desarrollado por Lucio Pastor Cabrera Olmedo
+============================================================
+
+COMO CREAR EL INSTALADOR DE WINDOWS (.exe)
+------------------------------------------------------------
+1. Descomprima TODO el archivo .zip en una carpeta simple
+   (ejemplo: C:\DistriCal). Evite ejecutarlo desde adentro del ZIP.
+2. Asegurese de tener instalado Node.js LTS (v20 o v22):
+   https://nodejs.org
+3. Haga doble clic en:
+   GENERAR_INSTALADOR_WINDOWS.bat
+
+Al finalizar (toma 1 minuto aprox.), se abrira la carpeta "release" con:
+  - DistriCal-Setup-1.0.0.exe  (Instalador completo para Windows)
+
+Si ocurre algun problema, se crea el archivo "build-windows.log"
+en esa misma carpeta con el detalle exacto.
+
+Cuando instale DistriCal en Windows:
+- Sus datos SQLite y respaldos automaticos se guardan en:
+  %APPDATA%\DistriCal\data\distritos.db
+
+OPCION RAPIDA SIN CREAR EL .EXE:
+------------------------------------------------------------
+Si desea usar DistriCal ahora mismo en su navegador local sin esperar
+al instalador Electron, haga doble clic en:
+  EJECUTAR_LOCAL_WINDOWS.bat
